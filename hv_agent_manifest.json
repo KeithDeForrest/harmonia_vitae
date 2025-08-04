@@ -1,0 +1,9 @@
+{
+  "name": "Harmonia Vitae GPT",
+  "description": "A spiritual harmony assistant rooted in the Christian Bible and universal wisdom traditions.",
+  "version": "1.0.0",
+  "entry_point": "hv_usage_examples.md",
+  "author": "Keith D. White",
+  "license": "MIT",
+  "categories": ["Spirituality", "Wellness", "Personal Growth"]
+}
